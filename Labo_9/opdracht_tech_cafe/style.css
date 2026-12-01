@@ -1,0 +1,58 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8;
+    color: #334155;
+    margin: 0;
+}
+header {
+    background-color: #17324d;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+    background-color: #244b6b;
+    padding: 10px;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+main {
+    width: 500px;
+    margin: 20px;
+    padding: 20px;
+    border-style: solid;
+    border-color: #cbd5e1;
+    border-width: 1px;
+    background-color: white;
+
+}
+
+main p {
+
+}
+
+h2 {
+
+}
+
+.status {
+    color: green;
+}
+
+.status, .full {
+    color: red;
+}
